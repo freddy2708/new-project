@@ -1,0 +1,8 @@
+# Python Dependencies for Network Simulation
+
+numpy
+scipy
+matplotlib
+networkx
+twisted
+scapy
